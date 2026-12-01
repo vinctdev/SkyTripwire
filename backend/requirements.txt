@@ -7,13 +7,13 @@
 # --- Direct dependencies (pyproject.toml) ---------------------------------------------------
 alembic==1.20.1             # database migrations
 anyio==4.16.0               # async runtime for the polling worker
-apprise==2.1.0              # notifications (Telegram, e-mail, ...)
-fastapi==0.162.2            # web framework and REST API
-httpx2==2.16.0              # HTTP client for adsb.lol
+apprise==2.2.0              # notifications (Telegram, e-mail, ...)
+fastapi==0.163.1            # web framework and REST API
+httpx2==2.16.2              # HTTP client for adsb.lol
 pydantic==2.14.3            # data validation
-pydantic-settings==2.16.2   # settings from environment variables
-sqlalchemy==2.1.8           # database access
-sqlmodel==0.0.48            # database models
+pydantic-settings==2.16.3   # settings from environment variables
+sqlalchemy==2.1.9           # database access
+sqlmodel==0.0.50            # database models
 uvicorn==0.54.0             # web server
 
 # --- Direct dependencies, optional FR24 provider (pyproject.toml extra "fr24") --------------
@@ -21,7 +21,7 @@ curl-cffi==0.17.0           # HTTP client used by FlightRadarAPI
 flightradarapi==1.7.1       # unofficial Flightradar24 client
 
 # --- Indirect dependencies, pulled in by the packages above --------------------------------
-annotated-doc==0.0.5        # via fastapi
+annotated-doc==0.0.6        # via fastapi
 annotated-types==0.8.0      # via pydantic
 beautifulsoup4==4.15.0      # via flightradarapi
 brotli==1.2.1               # via flightradarapi
@@ -30,7 +30,7 @@ cffi==2.1.1                 # via curl-cffi
 charset-normalizer==3.5.2   # via requests
 click==8.5.1                # via apprise, uvicorn
 h11==0.16.0                 # via httpcore2, uvicorn
-httpcore2==2.16.0           # via httpx2
+httpcore2==2.16.2           # via httpx2
 idna==3.20                  # via anyio, httpx2, requests
 mako==1.4.3                 # via alembic
 markdown==3.11.3            # via apprise
@@ -43,7 +43,7 @@ python-dotenv==1.2.4        # via pydantic-settings
 pyyaml==6.0.3               # via apprise
 requests==2.34.2            # via apprise, requests-oauthlib
 requests-oauthlib==2.0.0    # via apprise
-soupsieve==4.0.1            # via beautifulsoup4
+soupsieve==4.1.1            # via beautifulsoup4
 starlette==1.10.0           # via fastapi
 truststore==0.10.5          # via httpcore2, httpx2
 typing-extensions==4.16.0   # via fastapi, pydantic, sqlalchemy, starlette and others
